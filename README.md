@@ -4,7 +4,7 @@ ai-ml engineer · data scientist · cyber ops officer (army national guard)
 m.s. in artificial intelligence, boston university
 previously: capital one · wells fargo · mit lincoln laboratory
 status: burning tokens.
-kaggle: 1 solo gold, 3 silver, 6 bronze · rank 310/217603 · competitions master
+kaggle: 3 gold (1 solo), 3 silver, 6 bronze · rank 184/229052 · competitions master
 ```
 
 ```text
